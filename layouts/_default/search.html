@@ -63,6 +63,12 @@
     return safe.split(safeQuery).join(`<mark>${safeQuery}</mark>`);
   }
 
+  // 摘要：先 escape 全部，再只把 <br>、<br/>、<br /> 還原成真正換行
+  function formatSummary(text) {
+    return escapeHtml(text || "")
+      .replace(/&lt;br\s*\/?&gt;/gi, "<br>");
+  }
+
   async function runSearch(query) {
     resultsEl.innerHTML = "";
     if (!query) return;
@@ -85,7 +91,7 @@
       item.className = "search-result";
       item.innerHTML = `
         <h3><a href="${p.url}">${highlight(p.title, query)}</a></h3>
-        <p>${escapeHtml(p.excerpt)}</p>
+        <p>${formatSummary(p.excerpt)}</p>
       `;
       resultsEl.appendChild(item);
     }
