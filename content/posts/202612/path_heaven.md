@@ -48,4 +48,6 @@ image = "https://images.khcomic.com/202612/20261206/path_heaven_0.mp4"
 <br>作者路徑ig/噗浪有全章節可以閱讀，
 <br>請大家多多支持！
 
+帳號是walkaround14。
+
 {{< video src="202612/20261206/path_heaven_1.mp4" >}}
