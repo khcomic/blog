@@ -14,14 +14,12 @@ draft = false
 
 -
 
-現在網站還很陽春，
-
-緩慢把舊心得慢慢搬上來。
+現在正緩慢把舊心得慢慢搬上來。
 
 ---
 
 有什麼建議都隨時歡迎你回饋🖐🏻
-- [Threads](https://www.threads.com/@kh.is.now.insane)
+- [Threads](https://www.threads.com/@kh.blcomic)
 - Email : kh.bl.comic@gmail.com
 
 

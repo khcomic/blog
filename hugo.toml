@@ -48,36 +48,29 @@ unsafe = true
     weight = 4
 
   [[menu.main]]
+    identifier = "search"
+    name = "search"
+    title = "Search"
+    url = "/search"
+    weight = 5
+	
+  [[menu.main]]
     identifier = "recommendations"
     name = "recommendation"
     title = "recommendation"
     url = "/abc"
-    weight = 5
+    weight = 6
 
   [[menu.main]]
     identifier = "threads"
     name = "threads"
     title = "Threads"
-    url = "https://www.threads.com/@kh.is.now.insane"
-    weight = 6
-	
-  [[menu.main]]
-    identifier = "threads_old"
-    name = "legacy"
-    title = "Threads"
     url = "https://www.threads.com/@kh.blcomic"
     weight = 7
 	
-  [[menu.main]]
-    identifier = "search"
-    name = "search"
-    title = "Search"
-    url = "/search"
-    weight = 8
-
   [[menu.main]]
     identifier = "contact"
     name = "contact"
     title = "Threads"
     url = "mailto:kh.bl.comic@gmail.com"
-    weight = 9
+    weight = 8

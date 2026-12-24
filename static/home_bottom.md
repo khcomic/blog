@@ -24,6 +24,10 @@
 
 2026.08.01 / NOW INSANE - `kh.is.now.insane` 
 
+2026.11.07 / `kh.blcomic` 恢復
+
+2026.11.30 / `kh.is.now.insane` 再見
+
 ---
 
 
