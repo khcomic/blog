@@ -72,10 +72,32 @@ image = "https://images.khcomic.com/cdn-cgi/image/f=avif,q=80/202605/20260507/ya
 
 {{< gallery images="https://images.khcomic.com/cdn-cgi/image/f=avif,q=80/202605/20260507/yamaji_2.jpg|https://images.khcomic.com/cdn-cgi/image/f=avif,q=80/202605/20260507/yamaji_3.jpg|https://images.khcomic.com/cdn-cgi/image/f=avif,q=80/202605/20260507/yamaji_4.jpg|https://images.khcomic.com/cdn-cgi/image/f=avif,q=80/202605/20260507/yamaji_5.jpg|https://images.khcomic.com/cdn-cgi/image/f=avif,q=80/202605/20260507/yamaji_6.jpg" >}}
 
-20260613：
-<br>《靛藍色的愛戀Indogo Blue》之心得已佚失。
-<br>非常好看的長篇故事，
-<br>除了百合之外，還有探索性向的心情。
+やまじえびね《靛藍色的愛戀 INDIGO BLUE》
 
-如有幸帳號找回再補上。
+台灣角川於2005年代理發行的作品。
 
+我一直很喜歡貼近現實的成人戀愛。
+
+越貼近人性、越現實越好，
+<br>自私、任性、故作瀟灑、委曲求全，
+<br>尋覓著模糊但有大致方向的東西，
+<br>在互相傷害後才了解自己要的是什麼，
+<br>再盡自己畢生最大努力追求。
+
+雖然老師是百合名家，
+<br>我並不覺得自己「正在讀GL」，
+<br>這只是單純、非常好看的人的故事。
+
+希望大家能有機會能夠讀讀看，
+<br>在哪裡可以借得到……我不是很確定。
+
+互相追蹤的朋友如果想要讀，
+<br>請絕對不要吝嗇告訴我！
+
+我很希望能夠分享，真的。
+
+PS. 讀這本時讓我想起岡崎京子老師。
+<br>如果你也對貼近現實的成人戀愛有興趣，
+<br>我推薦《PINK》！硬塞給我姊之後他的感想是「也太悲傷了吧！」🤣
+
+![](https://images.khcomic.com/cdn-cgi/image/f=avif,q=80/202605/20260507/yamaji_7.jpg)
